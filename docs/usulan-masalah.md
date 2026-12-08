@@ -1,6 +1,8 @@
 Nama: Hanif Huwaidi Maajid
+
 Kelas: MKB 1B
-Mata kuliah: Algoritma dan Pemrograman C - Tugas Akhir Individu
+
+Mata kuliah: Algoritma dan Pemrograman C
 
 A. Permasalahan
 Latihan beban di gym memang harus ada pencatatan rutin supaya bisa melihat progres beban itu bertambah/menurun/stagnan. Sekarang banyak yang hanya mengingat atau menulis catatan latihan secara acak di catatan ponsel, tanpa memakai format yang sama. Hasilnya, orang yang latihan sering lupa beban terakhir yang diangkat, bingung apakah power dari gerakan itu naik atau stagnan, dan susah menghitung total beban kerja (workout volume) tiap kelompok otot secara manual.
