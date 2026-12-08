@@ -25,4 +25,5 @@ E. Batasan
 Terdapat beberapa batasan pada tugas akhir ini, yaitu program berjalan di terminal tanpa GUI, internet, atau basis data; data hanya disimpan sementara di memori (RAM) dengan kapasitas tetap 50 catatan dan dilengkapi 7 data contoh simulasi untuk demonstrasi; tidak ada fitur edit atau hapus data; tanggal dimasukkan secara manual dengan format YYYY-MM-DD; jumlah repetisi dianggap sama pada setiap set; serta program hanya memantau indikator latihan dan tidak membuktikan pertambahan massa otot secara medis.
 
 F. Rencana data, searching dan sorting
+
 Program ini menggunakan array of struct Latihan (id, tanggal, nama, otot, beban, set, dan repetisi) dengan kapasitas maksimal 50 data. Fitur sorting mengurutkan data berdasarkan beban terbesar ke terkecil menggunakan algoritma Bubble Sort, sedangkan fitur searching mencari riwayat latihan berdasarkan nama latihan atau kelompok otot menggunakan algoritma Linear Search. Selain itu, terdapat fitur pengolahan data berupa evaluasi strength progress (selisih beban awal dan akhir) serta rekap total workout volume (beban x set x repetisi) per kelompok otot.
