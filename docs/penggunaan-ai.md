@@ -2,8 +2,8 @@
 
 ## 1. Alat AI yang Digunakan
 Dalam pengerjaan tugas akhir ini, saya menggunakan dua alat AI sebagai asisten pengembangan dan penyusunan dokumentasi, yaitu:
-1. **Claude AI**
-2. **Google Gemini**
+1. Claude AI
+2. Google Gemini
 
 ---
 
