@@ -18,7 +18,7 @@ Berdasarkan pengalaman pribadi saya saat rutin melakukan latihan beban di gym pa
 
 ---
 
-## 2. Solusi dan Batasan
+# 2. Solusi dan Batasan
 
 ### 2.1 Solusi yang Ditawarkan
 1. Menyimpan riwayat latihan beban secara terstruktur (tanggal, nama latihan, kelompok otot, beban, jumlah set, dan repetisi).
@@ -36,7 +36,7 @@ Berdasarkan pengalaman pribadi saya saat rutin melakukan latihan beban di gym pa
 
 ---
 
-## 3. Rancangan Data dan Pembagian Fungsi
+# 3. Rancangan Data dan Pembagian Fungsi
 
 ### 3.1 Rancangan Struktur Data (`struct`)
 Setiap catatan gerakan latihan direpresentasikan menggunakan `struct Latihan` dan disimpan dalam array `struct Latihan dataLatihan[50];` yang dimulai dalam kondisi kosong (`jumlahLatihan = 0`) dengan penomoran ID otomatis (`idBerikutnya = 1`):
