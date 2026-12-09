@@ -1,0 +1,5 @@
+1. 2026-12-01 | Bench Press  | 1 (Chest) | 50  | 4 | 10
+2. 2026-12-02 | Squat        | 6 (Legs)  | 80  | 4 | 8
+3. 2026-12-04 | Lat Pulldown | 2 (Back)  | 45  | 3 | 12
+4. 2026-12-06 | Deadlift     | 2 (Back)  | 100 | 3 | 6
+5. 2026-12-08 | Bench Press  | 1 (Chest) | 60  | 4 | 10
