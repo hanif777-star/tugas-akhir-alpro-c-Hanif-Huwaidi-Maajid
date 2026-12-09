@@ -16,4 +16,4 @@
 
 - Menguji program pada beberapa skenario: data awal kosong, input normal, logika perhitungan, pengurutan, pencarian, dan input salah. Hasilnya dirangkum di docs/pengujian.md.
 - Merapikan src/main.c agar bersih dan mulai dari data kosong, lalu menyusun 5 data contoh untuk pengujian.
-- Melengkapi semua file di folder docs/ dan README.md, melakukan commit ke repositori GitHub, dan merekam video demonstrasi program.
+- Melengkapi semua file di folder docs/ dan README.md, melakukan commit ke repositori GitHub, dan membuat video presentasi.
