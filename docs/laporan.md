@@ -67,3 +67,28 @@ Kode program pada `src/main.c` dibagi secara modular ke dalam empat kelompok fun
 4. **Kontrol Program:** `tampilMenu()` dan `main()` — menjalankan perulangan menu `do-while` dan `switch-case` hingga pengguna memilih keluar (`0`).
 
 ---
+
+# 4. Algoritma Program dan Pemilihan Sorting / Searching
+
+### 4.1 Alur Algoritma Utama
+1. Program menginisialisasi `jumlahLatihan = 0` dan `idBerikutnya = 1`.
+2. Program menampilkan menu utama (`0`–`6`) dalam perulangan `do-while` dan memvalidasi pilihan pengguna.
+3. Setiap fungsi pengolahan (`2`–`6`) memeriksa kondisi `jumlahLatihan == 0` terlebih dahulu; jika kosong, program menampilkan pesan `"Belum ada data latihan."`.
+4. Setelah fitur selesai dijalankan, alur kembali ke menu utama hingga pengguna memasukkan `0` untuk keluar.
+
+### 4.2 Penjelasan Pemilihan Algoritma Sorting dan Searching
+- **Pemilihan Bubble Sort (`urutkanLatihan`):**  
+  *Bubble Sort* dipilih karena sesuai untuk ukuran data skala kecil (maksimal 50 catatan pada *array of struct*), mudah diimplementasikan secara mandiri tanpa pustaka pengurutan siap pakai, dan memiliki logika pertukaran elemen bersebelahan yang jelas saat mengurutkan nilai `beban` dari terbesar ke terkecil (*descending*). Pengurutan dilakukan pada array `salinan[]` agar urutan kronologis asli di `dataLatihan[]` tetap terjaga.
+- **Pemilihan Linear Search (`cariLatihan`):**  
+  *Linear Search* dipilih karena data latihan tersimpan secara kronologis sesuai waktu input (tidak terurut berdasarkan nama atau kelompok otot), sehingga pencarian berurutan dari indeks `0` hingga `jumlahLatihan - 1` tidak memerlukan pengurutan awal. Selain itu, *Linear Search* memungkinkan pencarian potongan kata (*substring*) yang bersifat *case-insensitive* serta mampu menampilkan seluruh catatan yang cocok (lebih dari satu hasil).
+
+---
+
+# 5. Ringkasan hasil pengujian
+
+Pengujian memakai compiler GCC di Windows 11 dan mencakup 8 kasus uji. Rincian lengkapnya ada di docs/pengujian.md.
+
+- **Data kosong:** menu 2 sampai 6 aman dijalankan dan menampilkan pesan "Belum ada data latihan.".
+Alur normal dan perhitungan: penambahan data, perhitungan volume otomatis, perbandingan kenaikan beban di Strength Progress, dan rekap volume di Workout Volume memberi nilai yang benar.
+- **Sorting dan searching:** Bubble Sort mengurutkan beban dari tertinggi ke terendah tanpa mengubah data asli. Linear Search menemukan semua data yang cocok dan memberi peringatan jika kata kunci tidak ada.
+- **Validasi input:** huruf pada kolom angka, tanggal salah seperti 2026-02-30, teks kosong, dan angka di luar batas ditolak dengan aman dan tanpa infinite loop.
