@@ -21,7 +21,6 @@ Berdasarkan pengalaman pribadi saya saat rutin melakukan latihan beban di gym pa
 ## 2. Solusi dan Batasan
 
 ### 2.1 Solusi yang Ditawarkan
-Program berbasis terminal menggunakan bahasa C bernama **Lifting Tracker** dibuat untuk menggantikan pencatatan manual tersebut dengan menyediakan fitur:
 1. Menyimpan riwayat latihan beban secara terstruktur (tanggal, nama latihan, kelompok otot, beban, jumlah set, dan repetisi).
 2. Membandingkan beban paling awal dan paling akhir pada gerakan latihan yang sama (*strength progress*) untuk melihat perkembangan kekuatan.
 3. Menghitung rekap total *workout volume* ($\text{beban} \times \text{set} \times \text{repetisi}$) per kelompok otot dalam rentang tanggal yang diinginkan.
@@ -34,5 +33,37 @@ Program berbasis terminal menggunakan bahasa C bernama **Lifting Tracker** dibua
 4. Tanggal sesi latihan dimasukkan secara manual dengan format `YYYY-MM-DD`.
 5. Jumlah repetisi dianggap sama pada setiap set dalam satu catatan gerakan.
 6. Program hanya memantau indikator performa latihan (beban dan volume), bukan mengukur atau membuktikan pertambahan massa otot secara medis.
+
+---
+
+## 3. Rancangan Data dan Pembagian Fungsi
+
+### 3.1 Rancangan Struktur Data (`struct`)
+Setiap catatan gerakan latihan direpresentasikan menggunakan `struct Latihan` dan disimpan dalam array `struct Latihan dataLatihan[50];` yang dimulai dalam kondisi kosong (`jumlahLatihan = 0`) dengan penomoran ID otomatis (`idBerikutnya = 1`):
+
+```c
+struct Latihan {
+    int  id;
+    char tanggal[11];   // Format YYYY-MM-DD
+    char nama[30];      // Nama gerakan latihan
+    char otot[15];      // Kelompok otot utama
+    int  beban;         // Beban angkatan (kg)
+    int  set;           // Jumlah set
+    int  repetisi;      // Jumlah repetisi per set
+};
+```
+
+### 3.2 Pembagian Fungsi
+Kode program pada `src/main.c` dibagi secara modular ke dalam empat kelompok fungsi:
+1. **Validasi Input:** `bacaTeks()`, `bacaInt()`, `validasiTanggal()`, `bacaTanggal()`, `pilihOtot()`, dan `bacaPeriode()` — membaca input melalui `fgets()` dan `strtol()`, menolak teks kosong, mengecek rentang angka, serta memvalidasi tanggal kalender `YYYY-MM-DD`.
+2. **Utilitas & Tampilan:** `hitungVolume()`, `samaTeks()`, `mengandungTeks()`, dan `tampilTabel()` — menghitung volume latihan, membandingkan teks tanpa membedakan huruf kapital (*case-insensitive*), serta mencetak tabel data.
+3. **Fitur Menu Utama:**
+   - `tambahLatihan()` (Menu 1): Menambah catatan latihan baru ke dalam array jika kapasitas belum penuh.
+   - `tampilRiwayat()` (Menu 2): Menampilkan seluruh catatan yang tersimpan dalam format tabel.
+   - `strengthProgress()` (Menu 3): Membandingkan beban paling awal dan paling akhir pada gerakan latihan yang sama.
+   - `volumeLatihan()` (Menu 4): Menghitung total volume per kelompok otot pada periode tanggal tertentu.
+   - `urutkanLatihan()` (Menu 5): Mengurutkan salinan data berdasarkan beban terbesar menggunakan *Bubble Sort*.
+   - `cariLatihan()` (Menu 6): Mencari data berdasarkan nama latihan atau kelompok otot menggunakan *Linear Search*.
+4. **Kontrol Program:** `tampilMenu()` dan `main()` — menjalankan perulangan menu `do-while` dan `switch-case` hingga pengguna memilih keluar (`0`).
 
 ---
