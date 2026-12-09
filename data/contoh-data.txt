@@ -1,5 +1,7 @@
-1. 2026-12-01 | Bench Press  | 1 (Chest) | 50  | 4 | 10
-2. 2026-12-02 | Squat        | 6 (Legs)  | 80  | 4 | 8
-3. 2026-12-04 | Lat Pulldown | 2 (Back)  | 45  | 3 | 12
-4. 2026-12-06 | Deadlift     | 2 (Back)  | 100 | 3 | 6
-5. 2026-12-08 | Bench Press  | 1 (Chest) | 60  | 4 | 10
+| Tanggal    | Latihan        | Otot     | Beban | Set | Repetisi |
+| :--------- | :------------- | :------- | ----: | --: | -------: |
+| 2026-11-03 | Bench Press    | Chest    |    40 |   3 |       10 |
+| 2026-11-05 | Squat          | Legs     |    60 |   4 |        8 |
+| 2026-11-12 | Lat Pulldown   | Back     |    35 |   3 |       10 |
+| 2026-11-17 | Bench Press    | Chest    |    50 |   3 |        8 |
+| 2026-11-20 | Overhead Press | Shoulder |    30 |   3 |       10 |
