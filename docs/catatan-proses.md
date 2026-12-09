@@ -2,9 +2,8 @@
 
 1. Pemilihan ide dan perancangan awal (27 November 2026)
 
-- Memilih topik tugas akhir yang berguna untuk kebutuhan sehari-hari, yaitu aplikasi pencatat latihan beban (Lifting Tracker).
-- Beberapa teman sekelas sempat tertarik pada topik ini, tetapi mereka pindah ke topik lain. Ide itu kemudian diambil dan dikembangkan menjadi program pemantau progres latihan beban.
-- Menulis latar belakang masalah di docs/usulan-masalah.md, merancang struct Latihan, menentukan 6 menu utama, dan menggambar flowchart alur utama dengan tangan.
+- Memilih topik untuk tugas akhir, saya terpikirkan aplikasi pencatat latihan beban (Lifting Tracker).
+- Beberapa teman sekelas sempat tertarik pada topik ini, tetapi mereka pindah ke topik lain. Ide itu kemudian saya ambil dan kembangkan menjadi program Lifting Tracker.
 
 2. Pembuatan dan penyempurnaan program (06 Desember 2026)
 
