@@ -109,7 +109,7 @@ Seluruh dokumen proses pengembangan tersimpan di dalam folder `docs/`:
 
 ## 5. Video Presentasi
 
-- **Tautan Video Demonstrasi:** [Tonton Video Presentasi Lifting Tracker](ISI_LINK_VIDEO_DI_SINI)
+- **Tautan Video Demonstrasi:** [Tonton Video Presentasi Lifting Tracker](https://youtu.be/62L182aj1zY?si=3h4R5bc-srs0y5z_)
 
 ---
 
