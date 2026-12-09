@@ -1,8 +1,7 @@
-Nama: Hanif Huwaidi Maajid
-
-Kelas: MKB 1B
-
-Mata kuliah: Algoritma dan Pemrograman C
+- Nama: Hanif Huwaidi Maajid
+- Kelas: MKB 1B
+- Mata Kuliah: Algoritma dan Pemrograman dasar
+- Nama Projek: Lifting Tracker
 
 A. Permasalahan
 
